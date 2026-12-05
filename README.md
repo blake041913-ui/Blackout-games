@@ -1,2 +1,0 @@
-# Blackout-games
-Blackout games
